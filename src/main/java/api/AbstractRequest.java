@@ -56,5 +56,4 @@ public abstract class AbstractRequest {
                 .statusCode(ExpectedStatusCode)
                 .extract().response();
     }
-
 }

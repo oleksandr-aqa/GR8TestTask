@@ -1,10 +1,10 @@
 package dto.request;
 
-import lombok.Builder;
-import lombok.Data;
-import lombok.NonNull;
+import lombok.*;
 
 @Data
+@NoArgsConstructor
+@AllArgsConstructor
 @Builder
 public class SearchBreweriesRequestDTO {
     @NonNull

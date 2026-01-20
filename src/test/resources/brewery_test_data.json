@@ -1,11 +1,22 @@
 {
-  "SEARCH_QUERY_PARAM_ONLY_1": { "query": "Hess" },
-  "SEARCH_QUERY_PARAM_ONLY_2": { "query": "DeFt" },
-  "SEARCH_QUERY_PARAM_ONLY_3": { "query": "San Diego" },
-
-  "ALL_PARAMETERS": { "query": "San Diego", "perPage": 3, "page": 1 },
-
-  "PARTIAL_CASE_INSENSITIVE": { "query": "DeFt" },
-
-  "NON_EXISTENT": { "query": "NonExistentBrewery" }
+  "SEARCH_QUERY_PARAM_ONLY_1": {
+    "query": "Hess"
+  },
+  "SEARCH_QUERY_PARAM_ONLY_2": {
+    "query": "DeFt"
+  },
+  "SEARCH_QUERY_PARAM_ONLY_3": {
+    "query": "San Diego"
+  },
+  "ALL_PARAMETERS": {
+    "query": "San Diego",
+    "perPage": 3,
+    "page": 1
+  },
+  "PARTIAL_CASE_INSENSITIVE": {
+    "query": "DeFt"
+  },
+  "NON_EXISTENT": {
+    "query": "NonExistentBrewery"
+  }
 }

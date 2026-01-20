@@ -10,11 +10,12 @@ import java.util.Map;
 
 import static io.restassured.RestAssured.given;
 
-public class BrewRequest extends AbstractRequest{
+public class BrewRequest extends AbstractRequest {
 
     private static final String BASE_BREWERIES_URL = "/v1/breweries";
 
-    @Step("Search breweries by query \"{request.query}\"")
+    //TODO:Think of a better way to implement it (putIfNotNull looks not very good, especially for every future field)
+    @Step("Search breweries by request \"{request}\"")
     public List<BreweryResponseDTO> searchBreweries(SearchBreweriesRequestDTO request, int expectedStatusCode) {
         Map<String, Object> queryParams = new java.util.HashMap<>();
         putIfNotNull(queryParams, "query", request.getQuery());

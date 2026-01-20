@@ -1,5 +1,4 @@
 import dataProviders.SearchBreweriesDataProvider;
-import dto.BreweryTestDataDTO;
 import dto.request.SearchBreweriesRequestDTO;
 import dto.response.BreweryResponseDTO;
 import org.testng.annotations.Test;
@@ -11,7 +10,7 @@ import java.util.Set;
 public class BrewTests extends BaseTest {
 
     @Test(description = "Search brewery with only required parameter 'query'", dataProvider = "onlyRequiredParamData", dataProviderClass = SearchBreweriesDataProvider.class)
-    public void searchBreweriesOnlyRequiredParam(BreweryTestDataDTO data) {
+    public void searchBreweriesOnlyRequiredParam(SearchBreweriesRequestDTO data) {
         SearchBreweriesRequestDTO request = SearchBreweriesRequestDTO.builder()
                 .query(data.getQuery())
                 .build();
@@ -25,7 +24,7 @@ public class BrewTests extends BaseTest {
     }
 
     @Test(description = "Search brew with all parameters", dataProvider = "allParametersData", dataProviderClass = SearchBreweriesDataProvider.class)
-    public void searchBreweriesAllParameters(BreweryTestDataDTO data) {
+    public void searchBreweriesAllParameters(SearchBreweriesRequestDTO data) {
         SearchBreweriesRequestDTO request = SearchBreweriesRequestDTO.builder()
                 .query(data.getQuery())
                 .perPage(data.getPerPage())
@@ -41,7 +40,7 @@ public class BrewTests extends BaseTest {
     }
 
     @Test(description = "Search brewery with partial and case-insensitive query", dataProvider = "partialCaseInsensitiveData", dataProviderClass = SearchBreweriesDataProvider.class)
-    public void searchBreweriesPartialCaseInsensitive(BreweryTestDataDTO data) {
+    public void searchBreweriesPartialCaseInsensitive(SearchBreweriesRequestDTO data) {
         SearchBreweriesRequestDTO request = SearchBreweriesRequestDTO.builder()
                 .query(data.getQuery())
                 .build();
@@ -53,7 +52,7 @@ public class BrewTests extends BaseTest {
     }
 
     @Test(description = "Search brewery with non-existent query", dataProvider = "nonExistentQueryData", dataProviderClass = SearchBreweriesDataProvider.class)
-    public void searchBreweriesNonExistentQuery(BreweryTestDataDTO data) {
+    public void searchBreweriesNonExistentQuery(SearchBreweriesRequestDTO data) {
         SearchBreweriesRequestDTO request = SearchBreweriesRequestDTO.builder()
                 .query(data.getQuery())
                 .build();
@@ -65,7 +64,7 @@ public class BrewTests extends BaseTest {
     }
 
     @Test(description = "Check pagination and per page functionality", dataProvider = "allParametersData", dataProviderClass = SearchBreweriesDataProvider.class)
-    public void searchBreweriesPaginationPerPage(BreweryTestDataDTO data) {
+    public void searchBreweriesPaginationPerPage(SearchBreweriesRequestDTO data) {
         SearchBreweriesRequestDTO requestPage1 = SearchBreweriesRequestDTO.builder()
                 .query(data.getQuery())
                 .perPage(data.getPerPage())
